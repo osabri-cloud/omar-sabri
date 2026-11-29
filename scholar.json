@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:24:08Z",
+  "updated": "2026-11-29T10:35:17Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 450,
-    "since": 360,
+    "all": 451,
+    "since": 361,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 176
+      "citations": 177
     }
   ],
   "articles": [
@@ -117,7 +117,7 @@
       "authors": "S Omar, AS Bassam, A Abdelrahman",
       "venue": "Computers, Materials & Continua, https://doi.org/10.32604/cmc.2025.066987, 2025",
       "year": 2025,
-      "cites": 35,
+      "cites": 36,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:MXK_kJrjxJIC"
     },
     {
