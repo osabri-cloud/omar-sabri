@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T21:40:16Z",
+  "updated": "2026-12-05T10:51:52Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 454,
-    "since": 364,
+    "all": 457,
+    "since": 367,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 179
+      "citations": 182
     }
   ],
   "articles": [
@@ -93,7 +93,7 @@
       "authors": "YM Alginahi, O Sabri, W Said",
       "venue": "Machines 13 (12), 1140, 2025",
       "year": 2025,
-      "cites": 49,
+      "cites": 50,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:KlAtU1dfN6UC"
     },
     {
@@ -117,7 +117,7 @@
       "authors": "S Omar, AS Bassam, A Abdelrahman",
       "venue": "Computers, Materials & Continua, https://doi.org/10.32604/cmc.2025.066987, 2025",
       "year": 2025,
-      "cites": 37,
+      "cites": 38,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:MXK_kJrjxJIC"
     },
     {
@@ -173,7 +173,7 @@
       "authors": "B Al-Shargabi, O Sabri, O Albahbouh Aldabbas, A Abuarqoub",
       "venue": "Proceedings of the 7th International Conference on Future Networks and …, 2023",
       "year": 2023,
-      "cites": 14,
+      "cites": 15,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:hqOjcs7Dif8C"
     },
     {
