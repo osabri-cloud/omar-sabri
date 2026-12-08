@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T03:12:51Z",
+  "updated": "2026-12-08T13:22:53Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 460,
-    "since": 370,
+    "all": 465,
+    "since": 375,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 185
+      "citations": 190
     }
   ],
   "articles": [
@@ -105,6 +105,14 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:Y0pCki6q_DkC"
     },
     {
+      "title": "A Lightweight Encryption Method for IoT-Based Healthcare Applications: A Review and Future Prospects",
+      "authors": "O Sabri, B Al-Shargabi, A Abuarqoub, TA Hakami",
+      "venue": "IoT 157, 288-302, 2025",
+      "year": 2025,
+      "cites": 40,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:0EnyYjriUFMC"
+    },
+    {
       "title": "Internet of Things: An exploration study of opportunities and challenges",
       "authors": "B Al-Shargabi, O Sabri",
       "venue": "2017 international conference on engineering & MIS (ICEMIS), 1-4, 2017",
@@ -119,14 +127,6 @@
       "year": 2025,
       "cites": 38,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:MXK_kJrjxJIC"
-    },
-    {
-      "title": "A Lightweight Encryption Method for IoT-Based Healthcare Applications: A Review and Future Prospects",
-      "authors": "O Sabri, B Al-Shargabi, A Abuarqoub, TA Hakami",
-      "venue": "IoT 157, 288-302, 2025",
-      "year": 2025,
-      "cites": 35,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:0EnyYjriUFMC"
     },
     {
       "title": "A critical review of auditing at the time of blockchain technology–a bibliometric analysis",
