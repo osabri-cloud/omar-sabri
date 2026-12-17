@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:32:49Z",
+  "updated": "2026-12-17T18:40:08Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 466,
-    "since": 376,
+    "all": 467,
+    "since": 377,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 191
+      "citations": 192
     }
   ],
   "articles": [
@@ -85,7 +85,7 @@
       "authors": "B Al-shargabi, O Sabri, S Aljawarneh",
       "venue": "PeerJ Computer Science, 2021",
       "year": 2021,
-      "cites": 54,
+      "cites": 55,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:LkGwnXOMwfcC"
     },
     {
