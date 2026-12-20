@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T08:18:44Z",
+  "updated": "2026-12-20T17:57:40Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 468,
-    "since": 378,
+    "all": 469,
+    "since": 379,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 192
+      "citations": 194
     }
   ],
   "articles": [
@@ -109,7 +109,7 @@
       "authors": "O Sabri, B Al-Shargabi, A Abuarqoub, TA Hakami",
       "venue": "IoT 157, 288-302, 2025",
       "year": 2025,
-      "cites": 40,
+      "cites": 41,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:0EnyYjriUFMC"
     },
     {
