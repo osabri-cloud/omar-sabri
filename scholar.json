@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T21:52:10Z",
+  "updated": "2026-12-22T09:04:41Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 469,
-    "since": 379,
+    "all": 471,
+    "since": 381,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 194
+      "citations": 196
     }
   ],
   "articles": [
@@ -173,7 +173,7 @@
       "authors": "B Al-Shargabi, O Sabri, O Albahbouh Aldabbas, A Abuarqoub",
       "venue": "Proceedings of the 7th International Conference on Future Networks and …, 2023",
       "year": 2023,
-      "cites": 15,
+      "cites": 16,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:hqOjcs7Dif8C"
     },
     {
@@ -237,7 +237,7 @@
       "authors": "M Abbas Fadhil Al-Husainy, B Al-Shargabi, O Sabri",
       "venue": "Information 17 (1), 2, 2025",
       "year": 2025,
-      "cites": 3,
+      "cites": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:Zph67rFs4hoC"
     },
     {
