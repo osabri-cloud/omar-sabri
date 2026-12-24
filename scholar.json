@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:57:22Z",
+  "updated": "2026-12-24T19:40:51Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -141,7 +141,7 @@
       "authors": "H Tahani, A Yasser, S Omar",
       "venue": "Future Internet 17 (9), 2025",
       "year": 2025,
-      "cites": 25,
+      "cites": 26,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:3fE2CSJIrl8C"
     },
     {
@@ -217,14 +217,6 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:u-x6o8ySG0sC"
     },
     {
-      "title": "Reinforcement learning for industrial automation: A comprehensive review of adaptive control and decision-making in smart factories. Machines, 13 (12), 1140",
-      "authors": "YM Alginahi, O Sabri, W Said",
-      "venue": "",
-      "year": 2025,
-      "cites": 5,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:4DMP91E08xMC"
-    },
-    {
       "title": "An enhanced arabic information retrieval using genetic algorithms: An experimental study and Results",
       "authors": "B Al-Shargabi, O Sabri, S Aljawarneh",
       "venue": "Aust. J. Basic Appl. Sci. 7, 242-248, 2013",
@@ -239,6 +231,14 @@
       "year": 2025,
       "cites": 4,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:Zph67rFs4hoC"
+    },
+    {
+      "title": "Reinforcement learning for industrial automation: A comprehensive review of adaptive control and decision-making in smart factories. Machines, 13 (12), 1140",
+      "authors": "YM Alginahi, O Sabri, W Said",
+      "venue": "",
+      "year": 2025,
+      "cites": 4,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:4DMP91E08xMC"
     },
     {
       "title": "A Novel Model for Aligning Knowledge Management Activities within the Process of Developing Quality Software",
