@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:26:20Z",
+  "updated": "2026-12-27T08:57:25Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 471,
-    "since": 381,
+    "all": 472,
+    "since": 382,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 196
+      "citations": 197
     }
   ],
   "articles": [
@@ -141,7 +141,7 @@
       "authors": "H Tahani, A Yasser, S Omar",
       "venue": "Future Internet 17 (9), 2025",
       "year": 2025,
-      "cites": 26,
+      "cites": 27,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:3fE2CSJIrl8C"
     },
     {
