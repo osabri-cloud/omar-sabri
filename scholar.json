@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T09:42:37Z",
+  "updated": "2026-12-29T20:58:06Z",
   "source": "https://scholar.google.com/citations?user=XtvII74AAAAJ",
   "name": "Omar Sabri",
   "affiliation": "Computer Science, Manar Aljanoub College, KSA",
@@ -11,8 +11,8 @@
     "Data Analytics"
   ],
   "citations": {
-    "all": 473,
-    "since": 383,
+    "all": 474,
+    "since": 384,
     "since_year": 2021
   },
   "h_index": {
@@ -76,7 +76,7 @@
     },
     {
       "year": 2026,
-      "citations": 198
+      "citations": 199
     }
   ],
   "articles": [
@@ -113,20 +113,20 @@
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:0EnyYjriUFMC"
     },
     {
+      "title": "The Role of Artificial Intelligence in Improving Diagnostic Accuracy in Medical Imaging: A Review",
+      "authors": "S Omar, AS Bassam, A Abdelrahman",
+      "venue": "Computers, Materials & Continua, https://doi.org/10.32604/cmc.2025.066987, 2025",
+      "year": 2025,
+      "cites": 39,
+      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:MXK_kJrjxJIC"
+    },
+    {
       "title": "Internet of Things: An exploration study of opportunities and challenges",
       "authors": "B Al-Shargabi, O Sabri",
       "venue": "2017 international conference on engineering & MIS (ICEMIS), 1-4, 2017",
       "year": 2017,
       "cites": 39,
       "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:qjMakFHDy7sC"
-    },
-    {
-      "title": "The Role of Artificial Intelligence in Improving Diagnostic Accuracy in Medical Imaging: A Review",
-      "authors": "S Omar, AS Bassam, A Abdelrahman",
-      "venue": "Computers, Materials & Continua, https://doi.org/10.32604/cmc.2025.066987, 2025",
-      "year": 2025,
-      "cites": 38,
-      "link": "https://scholar.google.com/citations?view_op=view_citation&hl=en&user=XtvII74AAAAJ&pagesize=100&citation_for_view=XtvII74AAAAJ:MXK_kJrjxJIC"
     },
     {
       "title": "A critical review of auditing at the time of blockchain technology–a bibliometric analysis",
